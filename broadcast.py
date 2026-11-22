@@ -214,6 +214,7 @@ if __name__ == '__main__':
     parser.add_argument('-g','--audio-gain',type=int,help='Audio Gain in dB (integer)')
     parser.add_argument('-G','--audio-gate',type=int,help='Audio Gate post-gain, can not be used with Audio Gain')
     parser.add_argument('-R','--rtsp-stream',type=str,help='Use to specify an RTSP stream on the network to use instead of USB camera')
+    parser.add_argument('--rtsp-audio',default=False,action='store_true',help='Use the audio track from the RTSP stream instead of the ALSA sound card')
     parser.add_argument('-P','--use-ptz',default=False,action='store_true',help='Use PTZ function on camera to set start/end/pause positions of camera')
     parser.add_argument('-s','--start-time',type=str,help='Broadcast start time in HH:MM:SS')
     parser.add_argument('-t','--run-time',type=str,default='1:10:00',help='Broadcast run time in HH:MM:SS')
@@ -359,6 +360,8 @@ if __name__ == '__main__':
                 args.rtsp_stream = config['source_rtsp_stream']
             if 'source_rtsp_lowbandwidth' in config:
                 rtsp_stream_lowbandwidth = config['source_rtsp_lowbandwidth']
+            if 'source_rtsp_audio' in config:
+                args.rtsp_audio = config['source_rtsp_audio']
             if 'source_usb_cam' in config:
                 source_usb_cam = config['source_usb_cam']
             if 'source_ptz_enable' in config:
@@ -433,6 +436,8 @@ if __name__ == '__main__':
                 num_from = config['notification_text_from']
             if 'notification_text_to' in config:
                 num_to = config['notification_text_to']
+            if 'viewer_sheet' in config: # set to null to disable writing viewer counts to a Google Sheet
+                googleDoc = config['viewer_sheet']
 
     if(args.audio_gain is not None and args.audio_gate is not None):
         print("!!Audio Gain and Audio Gate are mutually exclusive!!")
@@ -521,7 +526,13 @@ if __name__ == '__main__':
 
     audio_delay = ''
     video_delay = ''
-    if(args.audio_delay < 0):
+    audio_input = ' -f alsa -guess_layout_max 0 -i default:CARD=Device -thread_queue_size 2048'
+    rtsp_audio = args.rtsp_stream is not None and args.rtsp_audio
+    if(rtsp_audio): # audio comes from the RTSP stream, so there's no separate audio input to offset
+        audio_input = ''
+        if(args.audio_delay != 0):
+            print("Audio delay is ignored when using audio from the RTSP stream")
+    elif(args.audio_delay < 0):
         video_delay = " -itsoffset " + str(abs(args.audio_delay))
     else:
         audio_delay = " -itsoffset " + str(abs(args.audio_delay))
@@ -538,7 +549,7 @@ if __name__ == '__main__':
         camera_parameters = ' -c:v h264 -rtsp_transport tcp -i "rtsp://' + args.rtsp_stream + '" -vf fps=fps=15'
         camera_parameters_lbw = ' -c:v h264 -rtsp_transport tcp -i "rtsp://' + rtsp_stream_lowbandwidth + '" -vf fps=fps=15' if rtsp_stream_lowbandwidth is not None else None
         if(args.use_ptz):
-            ip_pattern = re.compile('''((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)''')
+            ip_pattern = re.compile('''((25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)''')
             match = ip_pattern.search(args.rtsp_stream)
             if match:
                 camera_ip = match.group(0)
@@ -664,12 +675,15 @@ if __name__ == '__main__':
     rtmp_host = resolve_rtmp_host('x.rtmp.youtube.com', rtmp_dns_cache, ward, num_from, num_to, verbose)
     rtmp_url_base = 'rtmp://' + rtmp_host + '/live2/' + args.youtube_key
 
-    ffmpeg = 'ffmpeg -thread_queue_size 2048' + audio_delay + ' -f alsa -guess_layout_max 0 -i default:CARD=Device -thread_queue_size 2048' + video_delay + camera_parameters + ' -c:v libx264 -profile:v high -pix_fmt yuv420p -preset superfast -g 7 -bf 2 -b:v 4096k -maxrate 4096k -bufsize 2048k -strict experimental -threads 4 -crf 18 -acodec aac -ar 44100 -b:a 128k -ac 1' + audio_parameters + ' -f flv ' + rtmp_url_base
-    ffmpeg_lbw = 'ffmpeg -thread_queue_size 2048' + audio_delay + ' -f alsa -guess_layout_max 0 -i default:CARD=Device -thread_queue_size 2048' + video_delay + camera_parameters_lbw + ' -c:v libx264 -profile:v high -pix_fmt yuv420p -preset superfast -g 7 -bf 2 -b:v 1024k -maxrate 1024k -bufsize 2048k -strict experimental -threads 4 -crf 18 -acodec aac -ar 44100 -b:a 128k -ac 1' + audio_parameters + ' -f flv ' + rtmp_url_base if camera_parameters_lbw is not None else ffmpeg
-    ffmpeg_audio = 'ffmpeg -thread_queue_size 2048' + audio_delay + ' -f alsa -guess_layout_max 0 -i default:CARD=Device -thread_queue_size 2048 -loop 1 -framerate 4 -i ' + audio_only_image + ' -r 4 -c:v libx264 -vf "fps=4, drawtext=font=calibri-bold:fontsize=12:fontcolor=#85200C:borderw=3:bordercolor=white:text=\\\'%{pts\:gmtime\:0\:%#M\\\\\:%S}\\\':x=(w-text_w)/2:y=185" -g 2 -threads 4 -crf 18 -acodec aac -ar 44100 -b:a 128k -ac 1' + audio_parameters + ' -f flv ' + rtmp_url_base if audio_only_image is not None else ffmpeg
-    ffmpeg_img = 'ffmpeg -thread_queue_size 2048 ' + pause_audio_cmd + ' -thread_queue_size 2048 -loop 1 -framerate 4 -i ' + args.pause_image + ' -r 4 -c:v libx264 -vf "fps=4, drawtext=font=calibri-bold:fontsize=56:fontcolor=#85200C:borderw=3:bordercolor=white:text=\\\'%{pts\:gmtime\:0\:%#M\\\\\:%S}\\\':x=(w-text_w)/2:y=835" -g 2' + (' -acodec aac -ar 44100 -b:a 128k -ac 1 -shortest ' if pause_music is not None else ' ') + '-f flv ' + rtmp_url_base
+    ffmpeg = 'ffmpeg -thread_queue_size 2048' + audio_delay + audio_input + video_delay + camera_parameters + ' -c:v libx264 -profile:v high -pix_fmt yuv420p -preset superfast -g 7 -bf 2 -b:v 4096k -maxrate 4096k -bufsize 2048k -strict experimental -threads 4 -crf 18 -acodec aac -ar 44100 -b:a 128k -ac 1' + audio_parameters + ' -f flv ' + rtmp_url_base
+    ffmpeg_lbw = 'ffmpeg -thread_queue_size 2048' + audio_delay + audio_input + video_delay + camera_parameters_lbw + ' -c:v libx264 -profile:v high -pix_fmt yuv420p -preset superfast -g 7 -bf 2 -b:v 1024k -maxrate 1024k -bufsize 2048k -strict experimental -threads 4 -crf 18 -acodec aac -ar 44100 -b:a 128k -ac 1' + audio_parameters + ' -f flv ' + rtmp_url_base if camera_parameters_lbw is not None else ffmpeg
+    audio_only_input = ' -rtsp_transport tcp -i "rtsp://' + args.rtsp_stream + '" -thread_queue_size 2048' if rtsp_audio else audio_input
+    audio_only_map = ' -map 1:v -map 0:a' if rtsp_audio else ''
+    ffmpeg_audio = 'ffmpeg -thread_queue_size 2048' + audio_delay + audio_only_input + ' -loop 1 -framerate 4 -i ' + audio_only_image + audio_only_map + ' -r 4 -c:v libx264 -vf "fps=4, drawtext=font=calibri-bold:fontsize=12:fontcolor=#85200C:borderw=3:bordercolor=white:text=\\\'%{pts\\:gmtime\\:0\\:%#M\\\\\\:%S}\\\':x=(w-text_w)/2:y=185" -g 2 -threads 4 -crf 18 -acodec aac -ar 44100 -b:a 128k -ac 1' + audio_parameters + ' -f flv ' + rtmp_url_base if audio_only_image is not None else ffmpeg
+    ffmpeg_img = 'ffmpeg -thread_queue_size 2048 ' + pause_audio_cmd + ' -thread_queue_size 2048 -loop 1 -framerate 4 -i ' + args.pause_image + ' -r 4 -c:v libx264 -vf "fps=4, drawtext=font=calibri-bold:fontsize=56:fontcolor=#85200C:borderw=3:bordercolor=white:text=\\\'%{pts\\:gmtime\\:0\\:%#M\\\\\\:%S}\\\':x=(w-text_w)/2:y=835" -g 2' + (' -acodec aac -ar 44100 -b:a 128k -ac 1 -shortest ' if pause_music is not None else ' ') + '-f flv ' + rtmp_url_base
 
-    broadcast_stream = [ffmpeg, ffmpeg_lbw, ffmpeg_audio]
+    broadcast_stream = [gf.ffmpeg_compat(ffmpeg), gf.ffmpeg_compat(ffmpeg_lbw), gf.ffmpeg_compat(ffmpeg_audio)]
+    ffmpeg_img = gf.ffmpeg_compat(ffmpeg_img)
     broadcast_downgrade_delay = [2, 4, 4] # how long to we wait before step from one broadcast stream to the next?
 
     for ffmpeg_command in broadcast_stream:

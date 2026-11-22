@@ -4,6 +4,11 @@ google-auth>=2.0.0
 google-auth-oauthlib>=1.0.0
 gspread==4.0.0
 tzlocal
+psutil
+Pillow
+dkimpy
+paramiko
+scp
 python-dateutil>=2.8.0
 requests>=2.20.0
 pandas>=1.3.0

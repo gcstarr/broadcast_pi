@@ -120,6 +120,7 @@ if __name__ == '__main__':
     num_to = args.num_to
     verbose = args.verbose
 
+    config_file = None
     if(args.config_file is not None):
         if("/" in args.config_file):
             config_file = args.config_file

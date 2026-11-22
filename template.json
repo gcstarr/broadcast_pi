@@ -5,7 +5,7 @@
     "title_card_base_image": "title_card.jpg",
     "title_card_filename": "ward_name",
     "title_card_title": "Welcome\nWard Name",
-    "title_card_pause_title": "Ward"
+    "title_card_pause_title": "Ward",
     "title_card_subtitle": "Online Broadcast",
     "title_card_pause_subtitle": "The broadcast has been paused",
     "broadcast_title_card": "thumbnail.jpg",
@@ -26,6 +26,7 @@
     "delete_ready": false,
     "source_rtsp_stream": "<ip-cam stream high bandwidth>",
     "source_rtsp_lowbandwidth": "<ip-cam stream low bandwidth>",
+    "source_rtsp_audio": false,
     "_source_usb_cam": "",
     "source_ptz_enable": true,
     "url_key": "",

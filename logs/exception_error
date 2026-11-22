@@ -1,0 +1,2288 @@
+
+
+ffmpeg poll failure context 11/15/2026, 11:07:41
+🔍 Last 5 stderr lines before poll failure:
+   Stream #0:0: Video: h264 (Main), yuvj420p(pc, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 30 fps, 30 tbr, 90k tbn, start 0.031689
+   Stream #0:1: Audio: aac (LC), 48000 Hz, stereo, fltp, 102 kb/s
+   [out#0/flv @ 0x591c01a48180] Error opening output rtmp://74.125.21.134/live2/<youtube-key>: Input/output error
+   Error opening output file rtmp://74.125.21.134/live2/<youtube-key>.
+   Error opening output files: Input/output error
+
+ffmpeg poll failure context 11/15/2026, 11:07:44
+🔍 Last 5 stderr lines before poll failure:
+   Stream #0:0: Video: h264 (Main), yuvj420p(pc, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 30 fps, 30 tbr, 90k tbn, start 0.030367
+   Stream #0:1: Audio: aac (LC), 48000 Hz, stereo, fltp, 101 kb/s
+   [out#0/flv @ 0x59db3a4d8180] Error opening output rtmp://74.125.21.134/live2/<youtube-key>: Input/output error
+   Error opening output file rtmp://74.125.21.134/live2/<youtube-key>.
+   Error opening output files: Input/output error
+
+ffmpeg poll failure context 11/15/2026, 11:07:45
+🔍 Last 5 stderr lines before poll failure:
+   Stream #0:0: Video: h264 (Main), yuvj420p(pc, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 30 fps, 30 tbr, 90k tbn, start 0.030378
+   Stream #0:1: Audio: aac (LC), 48000 Hz, stereo, fltp, 96 kb/s
+   [out#0/flv @ 0x5b2037ae3180] Error opening output rtmp://74.125.21.134/live2/<youtube-key>: Input/output error
+   Error opening output file rtmp://74.125.21.134/live2/<youtube-key>.
+   Error opening output files: Input/output error
+
+ffmpeg poll failure context 11/15/2026, 11:07:48
+🔍 Last 5 stderr lines before poll failure:
+   Stream #0:0: Video: h264 (Main), yuvj420p(pc, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 30 fps, 30 tbr, 90k tbn, start 0.031278
+   Stream #0:1: Audio: aac (LC), 48000 Hz, stereo, fltp, 105 kb/s
+   [out#0/flv @ 0x5765dfb22180] Error opening output rtmp://74.125.21.134/live2/<youtube-key>: Input/output error
+   Error opening output file rtmp://74.125.21.134/live2/<youtube-key>.
+   Error opening output files: Input/output error
+
+ffmpeg poll failure context 11/15/2026, 11:07:51
+🔍 Last 5 stderr lines before poll failure:
+   Stream #0:0: Video: h264 (Main), yuvj420p(pc, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 30 fps, 30 tbr, 90k tbn, start 0.030433
+   Stream #0:1: Audio: aac (LC), 48000 Hz, stereo, fltp, 103 kb/s
+   [out#0/flv @ 0x58630129c180] Error opening output rtmp://74.125.21.134/live2/<youtube-key>: Input/output error
+   Error opening output file rtmp://74.125.21.134/live2/<youtube-key>.
+   Error opening output files: Input/output error
+
+ffmpeg poll failure context 11/15/2026, 11:07:53
+🔍 Last 5 stderr lines before poll failure:
+   Stream #0:0: Video: h264 (Main), yuvj420p(pc, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 30 fps, 30 tbr, 90k tbn, start 0.030378
+   Stream #0:1: Audio: aac (LC), 48000 Hz, stereo, fltp, 99 kb/s
+   [out#0/flv @ 0x594d996ea180] Error opening output rtmp://74.125.21.134/live2/<youtube-key>: Input/output error
+   Error opening output file rtmp://74.125.21.134/live2/<youtube-key>.
+   Error opening output files: Input/output error
+
+ exception in poll failure handler 11/15/2026, 11:07:53
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Main Stream max failure reached
+
+
+ffmpeg poll failure context 11/15/2026, 11:07:56
+🔍 Last 5 stderr lines before poll failure:
+   Stream #0:0: Video: h264 (Main), yuvj420p(pc, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 30 fps, 30 tbr, 90k tbn, start 0.030356
+   Stream #0:1: Audio: aac (LC), 48000 Hz, stereo, fltp, 104 kb/s
+   [out#0/flv @ 0x5b723a40f280] Error opening output rtmp://74.125.21.134/live2/<youtube-key>: Input/output error
+   Error opening output file rtmp://74.125.21.134/live2/<youtube-key>.
+   Error opening output files: Input/output error
+
+ exception in poll failure handler 11/15/2026, 11:07:56
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Main Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:15
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5db37c5f57c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ffmpeg poll failure context 11/22/2026, 10:32:16
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5944784f27c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ffmpeg poll failure context 11/22/2026, 10:32:18
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5f5efd4327c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ffmpeg poll failure context 11/22/2026, 10:32:19
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x56d5d52bb7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:19
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:21
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5b2c790307c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:21
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:22
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5850060ee7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:22
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:24
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x58df873b17c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:24
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:25
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x57d9b410e7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:25
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:26
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5f99d42d47c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:26
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:28
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x567450d1b7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:28
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:30
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x58d8799f07c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:30
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:31
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x56a1429c27c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:31
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:32
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5f958af247c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:32
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:33
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x59e1b6a4c7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:33
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:35
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5994b9d3e7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:35
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:36
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5c410531b7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:36
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:32:38
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x621a662497c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:32:38
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:35
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x60cb9278f7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:35
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:36
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5ba080e587c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:36
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:38
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5afc1daa17c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:38
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:39
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6030a674e7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:39
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:41
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5e186da597c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:41
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:42
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5f67306347c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:42
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:43
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5eb4e49337c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:43
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:44
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6428d82737c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:44
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:46
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x61c557f5e7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:46
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:47
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6442f0afc7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:47
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:49
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x63d7538d97c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:49
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:50
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x64e2403897c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:50
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:52
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x57894d8257c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:52
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:53
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x617ccb8857c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:53
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:54
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5abf3eb6e7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:54
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:55
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5c5c86ba57c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:55
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:57
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5aaf5853c7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:57
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:34:58
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x60dfc0c127c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:34:58
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:00
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5f03bbb057c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:00
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:01
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x588f75dcc7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:01
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:02
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x61f6c93ca7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:02
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:04
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x63eab5ca17c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:04
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:05
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x55f08e26e7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:05
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:06
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x58cb6841b7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:06
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:08
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5a6932b777c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:08
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:09
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5cf56d8e77c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:09
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:11
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x566df47577c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:11
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:12
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5b33bca287c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:12
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:14
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5fc5424d57c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:14
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:15
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x55876cb007c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:15
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:16
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6134ae4597c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:16
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:17
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5aa0e015f7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:17
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:19
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5ff8e66f67c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:19
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:20
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x58857bd0d7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:20
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:22
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5576dd73a7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:22
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:23
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6375bdf027c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:23
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:25
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5a17acb337c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:25
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:26
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5609ab4ad7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:26
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:28
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5ac6a72fa7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:28
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:29
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5c5f01e2c7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:29
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:30
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x57b56848f7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:30
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:31
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x609afef107c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:31
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:33
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x55c1946827c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:33
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:34
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6488f37e77c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:34
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:36
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6129d6ebd7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:36
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:37
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6069da6827c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:37
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:39
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5609f628c7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:39
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:40
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6226444047c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:40
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:41
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5f151e85a7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:41
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:42
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6478b1b9c7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:42
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:44
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5c53702b37c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:44
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:45
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5cc81282e7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:45
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:47
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6207213f27c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:47
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:48
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5daf755e97c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:48
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:50
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x615e483f87c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:50
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:51
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x64e813af87c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:51
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:52
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x629f705737c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:52
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:54
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5a0aade717c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:54
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:55
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5e07bd8897c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:55
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:56
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x621c1d7d47c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:56
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:58
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x57b3f32057c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:58
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:35:59
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5cd68320f7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:35:59
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:01
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5edc4a6bd7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:01
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:02
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5bda80eb97c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:02
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:04
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6208867b47c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:04
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:05
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x598efee147c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:05
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:06
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6117ca56d7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:06
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:08
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x64b6e682d7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:08
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:09
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x621a75deb7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:09
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:10
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5f8f2597c7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:10
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:12
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5b8a09ce07c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:12
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:13
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x59ce3e6b87c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:13
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:15
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x57e983b2e7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:15
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:16
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5f87f18ba7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:16
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:17
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5c62166ba7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:17
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:18
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5d620af197c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:18
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:20
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x59c6b3c087c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:20
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:21
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5786d66cd7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:21
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:23
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5f4ebcbd07c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:23
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:24
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5dfa4c01d7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:24
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:26
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5c56ca6517c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:26
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:27
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5f29188b57c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:27
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:29
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5b42538fc7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:29
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:30
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5d307cd537c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:30
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:31
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5b8bed66b7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:31
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:32
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x56e1560ec7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:32
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:34
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6218d14c77c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:34
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:35
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x642440d507c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:35
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:36
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5b006a42c7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:36
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:38
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5b38154177c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:38
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:39
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x620c671cd7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:39
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:40
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5924847f47c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:40
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:42
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x605771f307c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:42
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:43
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5eb6ebcf37c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:43
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:45
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5c26cbdd47c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:45
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:46
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5d230d9af7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:46
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:48
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x56ce4cbca7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:48
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:49
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5aba2c9a37c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:49
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:51
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x56b74b3c07c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:51
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:52
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x619749afd7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:52
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:53
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5e411664d7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:53
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:54
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6395fd29c7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:54
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:56
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5eb19a8fa7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:56
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:57
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5725b54967c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:57
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:36:59
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5d28cebd57c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:36:59
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:00
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x616c7384f7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:00
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:01
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5870e414b7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:01
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:03
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x61b1c68b97c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:03
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:04
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x56ffafb3b7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:04
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:05
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x58bb7ceb17c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:05
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:07
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x60cc0fc237c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:07
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:08
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6221b839a7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:08
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:10
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5d28142127c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:10
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:11
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x61fc687837c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:11
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:13
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x56c7f92337c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:13
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:14
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x62531cc207c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:14
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:15
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x63a53a5977c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:15
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:16
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x60195efe77c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:16
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:18
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5f32f5c3b7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:18
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:19
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x5d9e229567c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:19
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:21
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x59cb5742f7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:21
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:22
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x6067b69607c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:22
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached
+
+
+ffmpeg poll failure context 11/22/2026, 10:37:24
+🔍 Last 5 stderr lines before poll failure:
+   Duration: 00:00:00.25, start: 0.000000, bitrate: 3482 kb/s
+   Stream #1:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 4 fps, 4 tbr, 4 tbn
+   [AVFilterGraph @ 0x558b46ebc7c0] No such filter: 'drawtext'
+   Error opening output file rtmp://142.250.105.134/live2/s4zr-ejdd-jqds-3ass-fvyb.
+   Error opening output files: Filter not found
+
+ exception in poll failure handler 11/22/2026, 10:37:24
+Traceback (most recent call last):
+  File "/home/stake/dev/broadcast_pi/broadcast_thrd.py", line 149, in handle_poll_failure
+    sys.exit(f"{stream_type} Stream max failure reached")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SystemExit: Pause Stream max failure reached

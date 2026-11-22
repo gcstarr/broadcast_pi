@@ -63,10 +63,15 @@ if os.path.exists(TWILIO_AUTH):
         print("SMS Account Auth File Read Failure")
         exit()
 
-client = Client(account_sid, auth_token)
+# SMS notifications are optional, without a Twilio auth file messages are just skipped
+client = Client(account_sid, auth_token) if os.path.exists(TWILIO_AUTH) else None
 
 def send_sms(num_from, num_to, sms_message, verbose = False, bypass_limit = False):
     try:
+        if(client is None):
+            if(verbose): print(f"SMS not sent, no {TWILIO_AUTH} file: {sms_message}")
+            return
+
         if(type(num_to) != list):
             num_to = [num_to]
         

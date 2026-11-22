@@ -24,19 +24,103 @@ Get the RPi powered up and on your network, then SSH into it using your favorite
 Next step is to get ffmpeg installed, and for that I compiled from source instead of using a pre-packaged binary. It does take some time to compile from source, so in my case I did it once and then cloned the SD card to each new system that I setup. I followed the instructions at https://iotfuse.com/2020/03/25/setting-up-a-raspberry-pi/ to compile, but here’s a quick rundown:
 
 ```
-sudo apt install git libasound2-dev libmp3lame-dev libfontconfig1-dev
+sudo apt install git libasound2-dev libmp3lame-dev libfontconfig1-dev libfreetype-dev libharfbuzz-dev
 git clone --depth 1  https://code.videolan.org/videolan/x264.git
 cd x264
 ./configure --host=arm-unknown-linux-gnueabi --enable-static --disable-opencl
 make -j4
 sudo make install
 cd ..
-git clone git://source.ffmpeg.org/ffmpeg --depth=1
+git clone --depth 1 https://git.ffmpeg.org/ffmpeg.git
 cd ffmpeg
- ./configure --arch=armel --target-os=linux --enable-gpl --enable-libx264 --enable-nonfree --enable-libmp3lame --enable-omx --enable-omx-rpi --extra-ldflags="-latomic" --enable-libfreetype --enable-libfontconfig
+ ./configure --arch=armel --target-os=linux --enable-gpl --enable-libx264 --enable-nonfree --enable-libmp3lame --enable-omx --enable-omx-rpi --extra-ldflags="-latomic" --enable-libfreetype --enable-libharfbuzz --enable-libfontconfig
 make -j4
 sudo make install
 ```
+
+## Running on Ubuntu under WSL2 (RTSP camera)
+
+The scripts can also run on a Windows PC using Ubuntu under WSL2, with an RTSP network camera that provides both video and audio. You don't need USB devices for this, so skip the `v4l2-ctl`, `video4linux2` and `/proc/asound/cards` steps further down.
+
+Prerequisites:
+
+1. WSL2 with an Ubuntu distribution installed (`wsl --install -d Ubuntu` from PowerShell).
+2. systemd enabled in WSL, because the broadcast timers created by `create_timer.py` are systemd timers. Make sure `/etc/wsl.conf` contains the following, then run `wsl --shutdown` from PowerShell and reopen Ubuntu:
+
+```
+[boot]
+systemd=true
+```
+
+3. The camera has to be reachable from WSL. The default NAT networking can normally reach cameras on your LAN. If it can't, add `networkingMode=mirrored` under `[wsl2]` in `%UserProfile%\.wslconfig` on Windows and restart WSL.
+
+To build ffmpeg for x86_64, run the included script. It installs the build dependencies, then compiles and installs x264 and ffmpeg (the work directory defaults to `~/ffmpeg_build`):
+
+```
+./wsl_setup.sh
+```
+
+Or run the equivalent commands by hand. They're the same as the Pi build above, but without the ARM/OMX options:
+
+```
+sudo apt install build-essential git nasm pkg-config libasound2-dev libmp3lame-dev libfontconfig1-dev libfreetype-dev libharfbuzz-dev
+git clone --depth 1 https://code.videolan.org/videolan/x264.git
+cd x264
+./configure --enable-static --enable-pic
+make -j4
+sudo make install
+cd ..
+git clone --depth 1 https://git.ffmpeg.org/ffmpeg.git
+cd ffmpeg
+./configure --enable-gpl --enable-nonfree --enable-libx264 --enable-libmp3lame --enable-libfreetype --enable-libharfbuzz --enable-libfontconfig
+make -j4
+sudo make install
+sudo ldconfig
+```
+
+Instead of listing video devices and sound cards, check that the camera's stream has one H.264 video stream and one audio stream:
+
+```
+ffprobe -hide_banner -rtsp_transport tcp -i "rtsp://<user>:<pass>@<camera-ip>/<path>"
+```
+
+The output should include lines similar to `Stream #0:0: Video: h264 ...` and `Stream #0:1: Audio: aac ...`.
+
+This is the RTSP equivalent of the test stream command at the end of this README, with audio and video both taken from the camera:
+
+```
+ffmpeg -rtsp_transport tcp -i "rtsp://<user>:<pass>@<camera-ip>/<path>" -vf fps=fps=15 -c:v libx264 -pix_fmt yuv420p -preset superfast -g 25 -b:v 3000k -maxrate 3000k -bufsize 1500k -acodec aac -ar 44100 -b:a 128k -ac 1 -t 1:05:00 -f flv <server URL>/<Stream Key>
+```
+
+Recent ffmpeg builds (like the one `wsl_setup.sh` compiles from the latest source) no longer accept `-thread_queue_size` before an input, so it's left out here. The scripts check for this and drop the option automatically when ffmpeg rejects it.
+
+To test locally without going live, replace `-t 1:05:00 -f flv <server URL>/<Stream Key>` with `-t 10 test.flv` and play back `test.flv`.
+
+Ubuntu doesn't allow `pip install` into the system Python, so install the scripts' Python packages into a virtual environment, and run the scripts with that environment's `python3`:
+
+```
+sudo apt install python3-venv
+python3 -m venv ~/broadcast_venv
+~/broadcast_venv/bin/pip install -r requirements.txt
+~/broadcast_venv/bin/python3 broadcast.py -c <config file>
+```
+
+With the scripts, pass the stream with `-R` and add `--rtsp-audio`, or set these keys in the JSON config file:
+
+```
+"source_rtsp_stream": "<user>:<pass>@<camera-ip>/<path>",
+"source_rtsp_audio": true,
+```
+
+Without `--rtsp-audio`, `broadcast.py` reads audio from the ALSA sound card `default:CARD=Device`, which doesn't exist under WSL.
+
+Known limitations under WSL:
+
+- `vcgencmd` only exists on Raspberry Pi. That means the temperature and throttle values in `count_viewers.py -N` and in the `broadcast_thrd.py` debug texts won't work, and `send_timers.py` reports a temperature of 0.
+- The `wlan0` SSID check in `send_timers.py` doesn't apply.
+- `--audio-delay` is ignored with `--rtsp-audio` because the camera's audio and video come in on the same input.
+
+## Raspberry Pi device setup
 
 Now that ffmpeg is installed, make sure everything is plugged in and lets verify that the pi can see everything.
 

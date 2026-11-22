@@ -26,7 +26,8 @@ import gspread # pip3 install gspread==4.0.0
 def setup_event_deletion(current_id, num_viewers, email_send, recurring, run_deletion_time, args, ward, num_from, num_to, broadcast_time = None, verbose = False):
     try:
         #deletion_command = 'echo ' + os.path.abspath(os.path.dirname(__file__)) + '/delete_event.py'
-        deletion_command = os.path.abspath(os.path.dirname(__file__)) + '/delete_event.py'
+        # run with the same interpreter as the calling script so a virtual environment's packages are available
+        deletion_command = sys.executable + ' ' + os.path.abspath(os.path.dirname(__file__)) + '/delete_event.py'
         if(args.config_file is not None):
             deletion_command = deletion_command + ' -c ' + args.config_file
         if(ward is not None):

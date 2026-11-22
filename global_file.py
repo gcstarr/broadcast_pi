@@ -4,6 +4,7 @@ import random
 import time
 import threading
 import psutil
+import subprocess
 
 from datetime import datetime
 
@@ -33,9 +34,24 @@ current_id = None
 
 audio_recorded = False
 
+input_queue_size_supported = None
+
 def sleep(min_timeout = 0.1, max_timeout = 2):
     time.sleep(random.uniform(min_timeout, max_timeout))
     return
+
+def ffmpeg_compat(ffmpeg_command):
+    # newer ffmpeg builds only accept -thread_queue_size as an output option, so drop it from the command if ffmpeg rejects it on an input
+    global input_queue_size_supported
+    if input_queue_size_supported is None:
+        try:
+            result = subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-thread_queue_size', '8', '-f', 'lavfi', '-i', 'anullsrc', '-t', '0.01', '-f', 'null', '-'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10)
+            input_queue_size_supported = (result.returncode == 0)
+        except Exception:
+            input_queue_size_supported = True
+    if input_queue_size_supported:
+        return ffmpeg_command
+    return ffmpeg_command.replace(' -thread_queue_size 2048', '')
 
 def kill_ffmpeg(calling_process, ward, youtube_key, num_from = None, num_to = None, verbose = None):
     for p in psutil.process_iter(attrs=['pid', 'cmdline']):
