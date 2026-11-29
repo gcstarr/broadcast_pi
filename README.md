@@ -120,6 +120,68 @@ Known limitations under WSL:
 - The `wlan0` SSID check in `send_timers.py` doesn't apply.
 - `--audio-delay` is ignored with `--rtsp-audio` because the camera's audio and video come in on the same input.
 
+## Moving to a new machine
+
+Cloning the repo doesn't bring over your config or credentials, because those files are gitignored. Copy them from the old machine into the repo folder on the new one, and keep them private: they contain your YouTube stream key, the camera password and your Google sign-in.
+
+| File | Needed for | What it is |
+|---|---|---|
+| `<ward>.json` (for example `kays.json`) | Always | The ward config: stream key, camera RTSP URL, title cards, schedule and viewer sheet |
+| `client_secret.json` | Always | The Google OAuth client ID and secret |
+| `<ward>.auth` (for example `kays.auth`) | Always | The saved Google sign-in token. If you don't copy it, sign in again as shown below |
+| `twilio.auth` | SMS alerts | Twilio credentials, used by `sms.py` |
+| `email.pass` | Email | The email account password, used by `send_email.py` |
+| `ssh.pass` and `~/.ssh/id_rsa` | Uploading the link page | The SSH key and its passphrase, used by `update_link.py` |
+
+The scripts create everything else again as they run (`rtmp_dns_cache.json`, `tmp/`, `logs/`, `html/status/`).
+
+Then, on the new machine:
+
+1. Build ffmpeg and create `~/broadcast_venv` as described above.
+2. If you didn't copy `<ward>.auth`, sign in to Google again. `google_auth.py` listens on port 8088 of the broadcast machine, so if you're connected over SSH, forward that port first (`ssh -L 8088:localhost:8088 <user>@<host>`). Then run the script from the repo folder, open the URL it prints, and approve access with the ward's YouTube account:
+
+```
+~/broadcast_venv/bin/python3 google_auth.py -c <ward>.json
+```
+
+   If you need a new `client_secret.json`, create an OAuth client ID of type "Desktop app" in the Google Cloud Console, in a project with the YouTube Data API v3, Google Sheets API and Google Drive API turned on. Then download its JSON as `client_secret.json`.
+
+3. To run a broadcast by hand along with the control web page, use `./start.sh`. It reads `BROADCAST_CONFIG` (default `kays.json`), `WEB_PORT` (default 8000), `CAMERA_IP` (default: taken from the config) and `PYTHON` (default `~/broadcast_venv/bin/python3`):
+
+```
+BROADCAST_CONFIG=<ward>.json ./start.sh
+```
+
+### Scheduled broadcasts (systemd)
+
+The timers that `create_timer.py` creates start `broadcast@<ward>.json.service`, so the `broadcast@.service` template unit in this repo has to be installed first. Run this from the repo folder, as the user who owns the repo. It fills in your user name, the repo path and the virtual environment's Python:
+
+```
+sed -e "s|@USER@|$USER|g" -e "s|@REPO_DIR@|$PWD|g" -e "s|@PYTHON@|$HOME/broadcast_venv/bin/python3|g" \
+    broadcast@.service | sudo tee /etc/systemd/system/broadcast@.service >/dev/null
+sudo systemctl daemon-reload
+```
+
+`create_timer.py` uses `at` to remove one-time timers after the broadcast, so install that too:
+
+```
+sudo apt install at
+```
+
+Then create the timer (it has to run as root):
+
+```
+sudo ~/broadcast_venv/bin/python3 create_timer.py -c <ward>.json
+```
+
+To test the service without waiting for the timer, run `sudo systemctl start broadcast@<ward>.json.service`, and follow its output with `journalctl -u broadcast@<ward>.json.service -f`.
+
+When a broadcast starts while another one is still running, `broadcast.py` stops the other one with `sudo systemctl stop`. The service runs as your user, so that needs passwordless sudo for `systemctl`. Add it with `sudo visudo -f /etc/sudoers.d/broadcast`:
+
+```
+<user> ALL=(root) NOPASSWD: /usr/bin/systemctl stop broadcast@*
+```
+
 ## Raspberry Pi device setup
 
 Now that ffmpeg is installed, make sure everything is plugged in and lets verify that the pi can see everything.

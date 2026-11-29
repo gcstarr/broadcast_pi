@@ -1,0 +1,30 @@
+# systemd template unit that create_timer.py's timers start.
+# The instance name is the JSON config file, e.g. broadcast@kays.json.service runs broadcast.py -c kays.json.
+#
+# Install (from the repo folder, as the user who owns the repo):
+#   sed -e "s|@USER@|$USER|g" -e "s|@REPO_DIR@|$PWD|g" -e "s|@PYTHON@|$HOME/broadcast_venv/bin/python3|g" \
+#       broadcast@.service | sudo tee /etc/systemd/system/broadcast@.service >/dev/null
+#   sudo systemctl daemon-reload
+
+[Unit]
+Description=YouTube broadcast for %i
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=@USER@
+# client_secret.json and <ward>.auth are read from the working directory
+WorkingDirectory=@REPO_DIR@
+Environment=PYTHONUNBUFFERED=1
+ExecStart=@PYTHON@ @REPO_DIR@/broadcast.py -c %i
+Restart=on-failure
+RestartSec=30
+# stop ffmpeg along with broadcast.py
+KillMode=control-group
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target
