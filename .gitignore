@@ -1,3 +1,4 @@
+rtmp_dns_cache.json
 client_secret.json
 link.html
 *.auth
@@ -144,3 +145,11 @@ dmypy.json
 
 # Cython debug symbols
 cython_debug/
+
+# ward configs contain the YouTube stream key and camera password
+kays.json
+test.flv
+html/status/
+html/camera.jpg
+
+tmp/
